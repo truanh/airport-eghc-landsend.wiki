@@ -3,7 +3,8 @@ Add-On Scenery Pack for Microsoft Flight Simulator 2020
 
 ## Installation
 To install the add on, you need to copy the `th-airport-eghc-landsend` folder from the release zip and place it in the `Community` folder.
-This folder is where you will have downloaded the large update when you first started the game, if you chose the default it will be depend on whether you have Steam or not
+
+This folder is where you will have downloaded the large update when you first started the game, if you chose the default the location will depend on whether you have Steam or not
 
 * Windows Store
 ```
