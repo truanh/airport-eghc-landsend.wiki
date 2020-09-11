@@ -1,3 +1,5 @@
+[[Screenshots|Screenshots]]
+
 Current Release:
 * [0.4.0](https://github.com/truanh/airport-eghc-landsend/releases/tag/0.4.0)
 
