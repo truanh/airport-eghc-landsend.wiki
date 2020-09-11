@@ -17,10 +17,11 @@ C:\Users\[Your User Name]\AppData\Local\Packages\Microsoft.FlightSimulator_8weky
 
 If you chose a custom path, just go there, you should find an `Official` and a `Community` folder.
 
-## Current Release [0.3.0]
-- Release Notes : https://github.com/truanh/airport-eghc-landsend/releases/tag/0.3.0
-- Download : https://github.com/truanh/airport-eghc-landsend/releases/download/0.3.0/th-airport-eghc-landsend_0.3.0.zip
+## Current Release [0.4.0]
+- Release Notes : https://github.com/truanh/airport-eghc-landsend/releases/tag/0.4.0
+- Download : https://github.com/truanh/airport-eghc-landsend/releases/download/0.4.0/th-airport-eghc-landsend_0.4.0.zip
 
 ## Previous Releases
+- 0.3.0 : https://github.com/truanh/airport-eghc-landsend/releases/tag/0.3.0
 - 0.2.0 : https://github.com/truanh/airport-eghc-landsend/releases/tag/0.2.0
 - 0.1.0 : https://github.com/truanh/airport-eghc-landsend/releases/tag/0.1.0
